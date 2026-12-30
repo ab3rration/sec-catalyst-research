@@ -1,1 +1,2 @@
 cycle_id,timestamp_utc,hypothesis_id,hypothesis_title,oos_events,oos_pf,oos_net_expectancy_pct,oos_t_stat,control_diff_pct,verdict,notes
+20261230_203208_d805f4,2026-12-30 20:35 UTC,FORM4_CLUSTER_BUY_V1,Open-Market Insider C-Suite Cluster Purchases Drift,14,1.230,0.880,0.30,-2.130,REJECT,"HARD REJECT (synthetic/random code detected: ['\\brandom\\.(gauss|normalvariate|uniform|randint|choice|seed)\\b']). The backtest fails multiple out-of-sample hard kill gates, specifically having only "
