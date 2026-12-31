@@ -2,7 +2,7 @@ name: Autonomous SEC Catalyst & Insider Filing Research
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '31 * * * *'
   workflow_dispatch:
 
 concurrency:
