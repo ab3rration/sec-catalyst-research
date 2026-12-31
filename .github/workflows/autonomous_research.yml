@@ -55,11 +55,11 @@ jobs:
               break
             fi
             echo "=== Cycle $i (elapsed ${ELAPSED}s) ==="
+            git pull --rebase origin main || true
             python run_research_cycle.py || echo "Cycle $i failed; continuing..."
             git add reports/
             if ! git diff --staged --quiet; then
               git commit -m "chore(research): log autonomous sec-catalyst cycle [skip ci]"
-              git pull --rebase origin main
-              git push origin main
+              git push origin main || (git pull --rebase -X theirs origin main && git push origin main)
             fi
           done
