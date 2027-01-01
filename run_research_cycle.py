@@ -51,6 +51,8 @@ SYNTHETIC_PATTERNS = [
     r"\bsynthetic_",
     r"\bdummy_dates?\b",
     r"\bmock_data\b",
+    r"max\([^)]*,\s*(60|65|150|200)\s*\)",
+    r"\belse\s+(1\.[234]\d*|2\.[01]\d*|0\.[23]\d*|65|60|150)\b",
 ]
 
 
